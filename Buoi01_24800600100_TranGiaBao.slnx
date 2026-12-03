@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Bai_lam_quen/Lab01_01.csproj" />
+  <Project Path="Bai_tap_lam_quen/Bai_tap_lam_quen.csproj" />
+  <Project Path="Lab01_02/Lab01_02.csproj" />
+</Solution>
